@@ -1,0 +1,4 @@
+dist: focal
+language: javascript
+script: echo "Teste demonstração"
+install: pular
